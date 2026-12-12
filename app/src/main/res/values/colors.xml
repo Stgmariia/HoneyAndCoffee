@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_cream">#F8E5D3</color>
+    <color name="card_white">#FAF5F0</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="honey_primary">#D97E1A</color>
+    <color name="honey_light">#F2D3B3</color>
+    <color name="coffee_dark">#3B2314</color>
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#756A63</color>
+    <color name="border_gray">#D6C7B9</color>
+    <color name="discount_green">#2E7D32</color>
+</resources>
